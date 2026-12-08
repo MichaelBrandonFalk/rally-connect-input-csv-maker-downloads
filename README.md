@@ -31,3 +31,16 @@ OS, architecture, format, direct HTTPS URL, and SHA-256 identify exact published
 Use `scripts/generate_sweet_suite_manifest.py` in the app source repository after all
 new downloads are published. It verifies remote byte hashes before writing this file.
 Publish artifacts first, then the verified manifest. Preserve all older packages.
+
+Installed identities: macOS keeps `com.michaelbrandonfalk.rally-connect-input-csv-maker.v1-58`
+stable from V1.60 onward (legacy public aliases `.v1-52` through `.v1-58`). Windows uses
+the existing portable executable `rally-connect-input-csv-maker.exe`, ProductName
+`Rally Connect Input CSV Maker`, with ProductVersion and a sidecar; there is no installer
+or uninstall-registry identity. Linux DEB Package remains `rally-connect-input-csv-maker`.
+The portable `app-version.json` is beside the executable in Mac Contents/MacOS,
+Windows and Linux portable `app/`, and DEB `/opt/rally-connect-input-csv-maker/`.
+
+V1.60.0 verification: 155 tests on macOS, Windows CI, and Linux CI; Mac ZIP extraction,
+arm64 binary/plist/signature/runtime checks; native Windows ProductVersion and GUI smoke
+test; Linux amd64 DEB Package/Version, extracted-install sidecar, and GUI smoke tests.
+All four public final files were downloaded in full and SHA-256 compared before manifest publication.

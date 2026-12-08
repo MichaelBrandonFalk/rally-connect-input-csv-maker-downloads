@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "appId": "rally-connect-input-csv-maker-downloads",
+  "name": "Rally Connect Input CSV Maker",
+  "downloads": [
+    {
+      "version": "1.60.0",
+      "os": "macos",
+      "arch": "arm64",
+      "format": "zip",
+      "url": "https://michaelbrandonfalk.github.io/rally-connect-input-csv-maker-downloads/downloads/Rally%20Connect%20Input%20CSV%20Maker%20V1_60%20macOS%20Apple%20Silicon.zip",
+      "sha256": "6c470a113811267e435b2abc3aadf63cc8be346d40b4b6f390ccbeefe9160a83"
+    },
+    {
+      "version": "1.60.0",
+      "os": "windows",
+      "arch": "x64",
+      "format": "zip",
+      "url": "https://michaelbrandonfalk.github.io/rally-connect-input-csv-maker-downloads/downloads/Rally%20Connect%20Input%20CSV%20Maker%20V1.60%20Windows%20x64.zip",
+      "sha256": "6746019a6a8a7adeab5f4bcf17d74019da8b64f592202b7b55faaad95bf54535"
+    },
+    {
+      "version": "1.60.0",
+      "os": "linux",
+      "arch": "x64",
+      "format": "deb",
+      "url": "https://michaelbrandonfalk.github.io/rally-connect-input-csv-maker-downloads/downloads/Rally%20Connect%20Input%20CSV%20Maker%20V1.60%20Linux%20Mint%20amd64.deb",
+      "sha256": "a4ca3f219be601f37af96e65324681efec10229c29a008f701688b9719ad0c8b"
+    },
+    {
+      "version": "1.60.0",
+      "os": "linux",
+      "arch": "x64",
+      "format": "tar.gz",
+      "url": "https://michaelbrandonfalk.github.io/rally-connect-input-csv-maker-downloads/downloads/Rally%20Connect%20Input%20CSV%20Maker%20V1.60%20Linux%20Mint%20x64.tar.gz",
+      "sha256": "e14d59b240c12ca3bfa98e1bd2bf2c8ce7cf9fb9a33fc5c71c0019589de96db3"
+    }
+  ]
+}
